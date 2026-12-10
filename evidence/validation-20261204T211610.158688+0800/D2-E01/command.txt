@@ -1,0 +1,1 @@
+D:\python3.14\python.exe -B -X utf8 lab_check.py --candidate-results D:\Codex\分布式数据库方向二-分片查询\evidence\experiments-20261204T211609.441529+0800\candidate.json

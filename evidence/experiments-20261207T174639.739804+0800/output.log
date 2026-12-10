@@ -1,0 +1,65 @@
+{
+  "status": "PASS",
+  "migration_one_percentage_point_criterion": false,
+  "scan_rows_without_with_pushdown": [
+    5,
+    2
+  ],
+  "sqlite_comparisons": 198,
+  "crossover": [
+    {
+      "customers": 767,
+      "orders": 1536,
+      "broadcast": 2301,
+      "repartition": 2303,
+      "auto": 2301,
+      "chosen": "broadcast"
+    },
+    {
+      "customers": 768,
+      "orders": 1536,
+      "broadcast": 2304,
+      "repartition": 2304,
+      "auto": 2304,
+      "chosen": "repartition"
+    },
+    {
+      "customers": 769,
+      "orders": 1536,
+      "broadcast": 2307,
+      "repartition": 2305,
+      "auto": 2305,
+      "chosen": "repartition"
+    }
+  ],
+  "migration_rows": 927,
+  "total_rows": 1200,
+  "migration_ratio": 0.7725,
+  "modulo_uniform_theory": 0.75,
+  "balanced_control": {
+    "moved": 900,
+    "total": 1200
+  },
+  "hotspot": [
+    {
+      "layout": "customer_id",
+      "load": [
+        22,
+        34,
+        24,
+        400
+      ],
+      "model_p99_ticks": 714
+    },
+    {
+      "layout": "order_id",
+      "load": [
+        123,
+        119,
+        105,
+        133
+      ],
+      "model_p99_ticks": 15
+    }
+  ]
+}

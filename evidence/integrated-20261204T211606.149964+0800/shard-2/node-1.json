@@ -1,0 +1,1 @@
+[1,0,[[1,"noop"],[1,"[\"put\", \"customers/1\", {\"customer_id\": 1, \"name\": \"客户 1\"}]"],[1,"[\"put\", \"orders/12\", {\"order_id\": 12, \"customer_id\": 2, \"amount\": 100}]"]],3]

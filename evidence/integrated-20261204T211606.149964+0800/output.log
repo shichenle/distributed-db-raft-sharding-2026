@@ -1,0 +1,542 @@
+{
+  "failed_shard": 0,
+  "queries": [
+    {
+      "phase": "before",
+      "strategy": "broadcast",
+      "auto_choice": "repartition",
+      "estimated_transfer_rows": 9,
+      "simulated_transfer_rows": 9,
+      "elapsed_ms": 0.1012,
+      "orders_before": 4,
+      "orders_after": 4,
+      "partial_groups": 3,
+      "details": [
+        [
+          1,
+          "客户 1",
+          10,
+          30
+        ],
+        [
+          1,
+          "客户 1",
+          11,
+          70
+        ],
+        [
+          2,
+          "客户 2",
+          12,
+          100
+        ]
+      ],
+      "totals": [
+        [
+          1,
+          100,
+          2
+        ],
+        [
+          2,
+          100,
+          1
+        ]
+      ]
+    },
+    {
+      "phase": "before",
+      "strategy": "repartition",
+      "auto_choice": "repartition",
+      "estimated_transfer_rows": 7,
+      "simulated_transfer_rows": 7,
+      "elapsed_ms": 0.0621,
+      "orders_before": 4,
+      "orders_after": 4,
+      "partial_groups": 2,
+      "details": [
+        [
+          1,
+          "客户 1",
+          10,
+          30
+        ],
+        [
+          1,
+          "客户 1",
+          11,
+          70
+        ],
+        [
+          2,
+          "客户 2",
+          12,
+          100
+        ]
+      ],
+      "totals": [
+        [
+          1,
+          100,
+          2
+        ],
+        [
+          2,
+          100,
+          1
+        ]
+      ]
+    },
+    {
+      "phase": "after",
+      "strategy": "broadcast",
+      "auto_choice": "repartition",
+      "estimated_transfer_rows": 9,
+      "simulated_transfer_rows": 9,
+      "elapsed_ms": 0.0468,
+      "orders_before": 4,
+      "orders_after": 4,
+      "partial_groups": 3,
+      "details": [
+        [
+          1,
+          "客户 1",
+          10,
+          30
+        ],
+        [
+          1,
+          "客户 1",
+          11,
+          70
+        ],
+        [
+          2,
+          "客户 2",
+          12,
+          100
+        ]
+      ],
+      "totals": [
+        [
+          1,
+          100,
+          2
+        ],
+        [
+          2,
+          100,
+          1
+        ]
+      ]
+    },
+    {
+      "phase": "after",
+      "strategy": "repartition",
+      "auto_choice": "repartition",
+      "estimated_transfer_rows": 7,
+      "simulated_transfer_rows": 7,
+      "elapsed_ms": 0.0542,
+      "orders_before": 4,
+      "orders_after": 4,
+      "partial_groups": 2,
+      "details": [
+        [
+          1,
+          "客户 1",
+          10,
+          30
+        ],
+        [
+          1,
+          "客户 1",
+          11,
+          70
+        ],
+        [
+          2,
+          "客户 2",
+          12,
+          100
+        ]
+      ],
+      "totals": [
+        [
+          1,
+          100,
+          2
+        ],
+        [
+          2,
+          100,
+          1
+        ]
+      ]
+    }
+  ],
+  "history": [
+    {
+      "id": "0/0",
+      "key": "customers/3",
+      "action": "put",
+      "value": {
+        "customer_id": 3,
+        "name": "客户 3"
+      },
+      "start": 6252375934500,
+      "end": 6252411834500,
+      "ok": true,
+      "result": true,
+      "shard": 0
+    },
+    {
+      "id": "0/1",
+      "key": "orders/10",
+      "action": "put",
+      "value": {
+        "order_id": 10,
+        "customer_id": 1,
+        "amount": 30
+      },
+      "start": 6252489993800,
+      "end": 6252527025900,
+      "ok": true,
+      "result": true,
+      "shard": 0
+    },
+    {
+      "id": "0/2",
+      "key": "customers/3",
+      "action": "get",
+      "value": null,
+      "start": 6252640882000,
+      "end": 6252643270600,
+      "ok": true,
+      "result": {
+        "customer_id": 3,
+        "name": "客户 3"
+      },
+      "shard": 0
+    },
+    {
+      "id": "0/3",
+      "key": "orders/10",
+      "action": "get",
+      "value": null,
+      "start": 6252655138900,
+      "end": 6252657470600,
+      "ok": true,
+      "result": {
+        "order_id": 10,
+        "customer_id": 1,
+        "amount": 30
+      },
+      "shard": 0
+    },
+    {
+      "id": "0/4",
+      "key": "probe/thread",
+      "action": "put",
+      "value": 0,
+      "start": 6252669728900,
+      "end": 6252707685800,
+      "ok": true,
+      "result": true,
+      "shard": 0
+    },
+    {
+      "id": "0/5",
+      "key": "probe/thread",
+      "action": "put",
+      "value": 1,
+      "start": 6252669971500,
+      "end": 6252746895800,
+      "ok": true,
+      "result": true,
+      "shard": 0
+    },
+    {
+      "id": "0/6",
+      "key": "probe/thread",
+      "action": "put",
+      "value": 2,
+      "start": 6252670065900,
+      "end": 6252782821200,
+      "ok": true,
+      "result": true,
+      "shard": 0
+    },
+    {
+      "id": "0/7",
+      "key": "probe/thread",
+      "action": "get",
+      "value": null,
+      "start": 6254367172900,
+      "end": 6254369033500,
+      "ok": true,
+      "result": 2,
+      "shard": 0
+    },
+    {
+      "id": "0/8",
+      "key": "customers/3",
+      "action": "get",
+      "value": null,
+      "start": 6254370270400,
+      "end": 6254371613800,
+      "ok": true,
+      "result": {
+        "customer_id": 3,
+        "name": "客户 3"
+      },
+      "shard": 0
+    },
+    {
+      "id": "0/9",
+      "key": "orders/10",
+      "action": "get",
+      "value": null,
+      "start": 6254382505400,
+      "end": 6254383882400,
+      "ok": true,
+      "result": {
+        "order_id": 10,
+        "customer_id": 1,
+        "amount": 30
+      },
+      "shard": 0
+    },
+    {
+      "id": "1/0",
+      "key": "customers/2",
+      "action": "put",
+      "value": {
+        "customer_id": 2,
+        "name": "客户 2"
+      },
+      "start": 6252411852300,
+      "end": 6252452877200,
+      "ok": true,
+      "result": true,
+      "shard": 1
+    },
+    {
+      "id": "1/1",
+      "key": "orders/11",
+      "action": "put",
+      "value": {
+        "order_id": 11,
+        "customer_id": 1,
+        "amount": 70
+      },
+      "start": 6252527044600,
+      "end": 6252565228400,
+      "ok": true,
+      "result": true,
+      "shard": 1
+    },
+    {
+      "id": "1/2",
+      "key": "orders/13",
+      "action": "put",
+      "value": {
+        "order_id": 13,
+        "customer_id": 4,
+        "amount": 50
+      },
+      "start": 6252565244500,
+      "end": 6252600834200,
+      "ok": true,
+      "result": true,
+      "shard": 1
+    },
+    {
+      "id": "1/3",
+      "key": "customers/2",
+      "action": "get",
+      "value": null,
+      "start": 6252645372500,
+      "end": 6252647862900,
+      "ok": true,
+      "result": {
+        "customer_id": 2,
+        "name": "客户 2"
+      },
+      "shard": 1
+    },
+    {
+      "id": "1/4",
+      "key": "orders/11",
+      "action": "get",
+      "value": null,
+      "start": 6252659540500,
+      "end": 6252662030100,
+      "ok": true,
+      "result": {
+        "order_id": 11,
+        "customer_id": 1,
+        "amount": 70
+      },
+      "shard": 1
+    },
+    {
+      "id": "1/5",
+      "key": "orders/13",
+      "action": "get",
+      "value": null,
+      "start": 6252662032700,
+      "end": 6252664417000,
+      "ok": true,
+      "result": {
+        "order_id": 13,
+        "customer_id": 4,
+        "amount": 50
+      },
+      "shard": 1
+    },
+    {
+      "id": "1/6",
+      "key": "customers/2",
+      "action": "get",
+      "value": null,
+      "start": 6254373998300,
+      "end": 6254376493600,
+      "ok": true,
+      "result": {
+        "customer_id": 2,
+        "name": "客户 2"
+      },
+      "shard": 1
+    },
+    {
+      "id": "1/7",
+      "key": "orders/11",
+      "action": "get",
+      "value": null,
+      "start": 6254386174000,
+      "end": 6254388522600,
+      "ok": true,
+      "result": {
+        "order_id": 11,
+        "customer_id": 1,
+        "amount": 70
+      },
+      "shard": 1
+    },
+    {
+      "id": "1/8",
+      "key": "orders/13",
+      "action": "get",
+      "value": null,
+      "start": 6254388525300,
+      "end": 6254390903300,
+      "ok": true,
+      "result": {
+        "order_id": 13,
+        "customer_id": 4,
+        "amount": 50
+      },
+      "shard": 1
+    },
+    {
+      "id": "2/0",
+      "key": "customers/1",
+      "action": "put",
+      "value": {
+        "customer_id": 1,
+        "name": "客户 1"
+      },
+      "start": 6252452896500,
+      "end": 6252489974200,
+      "ok": true,
+      "result": true,
+      "shard": 2
+    },
+    {
+      "id": "2/1",
+      "key": "orders/12",
+      "action": "put",
+      "value": {
+        "order_id": 12,
+        "customer_id": 2,
+        "amount": 100
+      },
+      "start": 6252600851500,
+      "end": 6252637821700,
+      "ok": true,
+      "result": true,
+      "shard": 2
+    },
+    {
+      "id": "2/2",
+      "key": "customers/1",
+      "action": "get",
+      "value": null,
+      "start": 6252650376900,
+      "end": 6252652607700,
+      "ok": true,
+      "result": {
+        "customer_id": 1,
+        "name": "客户 1"
+      },
+      "shard": 2
+    },
+    {
+      "id": "2/3",
+      "key": "orders/12",
+      "action": "get",
+      "value": null,
+      "start": 6252666726600,
+      "end": 6252669280200,
+      "ok": true,
+      "result": {
+        "order_id": 12,
+        "customer_id": 2,
+        "amount": 100
+      },
+      "shard": 2
+    },
+    {
+      "id": "2/4",
+      "key": "customers/1",
+      "action": "get",
+      "value": null,
+      "start": 6254379073000,
+      "end": 6254381333600,
+      "ok": true,
+      "result": {
+        "customer_id": 1,
+        "name": "客户 1"
+      },
+      "shard": 2
+    },
+    {
+      "id": "2/5",
+      "key": "orders/12",
+      "action": "get",
+      "value": null,
+      "start": 6254393120300,
+      "end": 6254395774000,
+      "ok": true,
+      "result": {
+        "order_id": 12,
+        "customer_id": 2,
+        "amount": 100
+      },
+      "shard": 2
+    }
+  ],
+  "check": {
+    "status": "PASS",
+    "keys": {
+      "customers/3": true,
+      "orders/10": true,
+      "probe/thread": true,
+      "customers/2": true,
+      "orders/11": true,
+      "orders/13": true,
+      "customers/1": true,
+      "orders/12": true
+    }
+  }
+}

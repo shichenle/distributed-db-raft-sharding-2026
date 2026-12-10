@@ -1,0 +1,1 @@
+D:\python3.14\python.exe -B -X utf8 run.py --demo --routing range --shards 4 --min-amount 60

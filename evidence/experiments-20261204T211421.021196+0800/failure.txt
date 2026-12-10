@@ -1,0 +1,3 @@
+query_experiments.run → Coordinator.scan(pushdown=False) → len(allrows)
+TypeError: object of type 'Stream' has no len()
+已在 ExchangeInput.rows 返回的 Stream 上补充 __len__，随后重新运行。

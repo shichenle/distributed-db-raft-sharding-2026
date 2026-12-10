@@ -1,0 +1,206 @@
+{
+  "valid": {
+    "status": "PASS",
+    "keys": {
+      "k": true
+    }
+  },
+  "stale": {
+    "status": "FAIL",
+    "keys": {
+      "k": false
+    }
+  },
+  "concurrent": [
+    {
+      "scenario": "strong-none",
+      "events": 64,
+      "operations": 32,
+      "linear": {
+        "status": "PASS",
+        "visited": 33,
+        "witness": [
+          "3:0:write",
+          "2:0:write",
+          "6:0:write",
+          "4:0:write",
+          "7:0:write",
+          "5:0:write",
+          "0:0:write",
+          "1:0:write",
+          "3:0:read",
+          "6:0:read",
+          "2:0:read",
+          "4:0:read",
+          "7:0:read",
+          "5:0:read",
+          "0:0:read",
+          "1:0:read",
+          "3:1:write",
+          "6:1:write",
+          "7:1:write",
+          "2:1:write",
+          "4:1:write",
+          "5:1:write",
+          "0:1:write",
+          "1:1:write",
+          "3:1:read",
+          "6:1:read",
+          "7:1:read",
+          "2:1:read",
+          "4:1:read",
+          "5:1:read",
+          "0:1:read",
+          "1:1:read"
+        ]
+      },
+      "ryw": {
+        "status": "PASS",
+        "violations": []
+      },
+      "monotonic": {
+        "status": "PASS",
+        "violations": []
+      },
+      "nemesis": [
+        {
+          "active": true,
+          "effect": "single-copy control"
+        },
+        {
+          "active": false,
+          "effect": "single-copy control"
+        },
+        {
+          "active": false,
+          "effect": "single-copy control"
+        }
+      ]
+    },
+    {
+      "scenario": "weak-route+lag",
+      "events": 64,
+      "operations": 32,
+      "linear": {
+        "status": "FAIL",
+        "visited": 9,
+        "witness": null
+      },
+      "ryw": {
+        "status": "FAIL",
+        "violations": [
+          {
+            "op": "5:0:read",
+            "minimum": 1,
+            "observed": 0
+          },
+          {
+            "op": "6:0:read",
+            "minimum": 3,
+            "observed": 0
+          },
+          {
+            "op": "1:0:read",
+            "minimum": 2,
+            "observed": 0
+          },
+          {
+            "op": "4:0:read",
+            "minimum": 5,
+            "observed": 0
+          },
+          {
+            "op": "2:0:read",
+            "minimum": 4,
+            "observed": 0
+          },
+          {
+            "op": "3:0:read",
+            "minimum": 8,
+            "observed": 0
+          },
+          {
+            "op": "7:0:read",
+            "minimum": 6,
+            "observed": 0
+          },
+          {
+            "op": "0:0:read",
+            "minimum": 7,
+            "observed": 0
+          },
+          {
+            "op": "5:1:read",
+            "minimum": 9,
+            "observed": 0
+          },
+          {
+            "op": "1:1:read",
+            "minimum": 10,
+            "observed": 0
+          },
+          {
+            "op": "6:1:read",
+            "minimum": 11,
+            "observed": 0
+          },
+          {
+            "op": "2:1:read",
+            "minimum": 12,
+            "observed": 0
+          },
+          {
+            "op": "3:1:read",
+            "minimum": 14,
+            "observed": 0
+          },
+          {
+            "op": "7:1:read",
+            "minimum": 13,
+            "observed": 0
+          },
+          {
+            "op": "0:1:read",
+            "minimum": 16,
+            "observed": 0
+          },
+          {
+            "op": "4:1:read",
+            "minimum": 15,
+            "observed": 0
+          }
+        ]
+      },
+      "monotonic": {
+        "status": "PASS",
+        "violations": []
+      },
+      "nemesis": [
+        {
+          "t": 6251625911000,
+          "active": true,
+          "modes": [
+            "lag",
+            "route"
+          ]
+        },
+        {
+          "t": 6251658817000,
+          "active": false,
+          "modes": [
+            "lag",
+            "route"
+          ]
+        },
+        {
+          "t": 6251666221300,
+          "active": false,
+          "modes": [
+            "lag",
+            "route"
+          ]
+        }
+      ]
+    }
+  ]
+}

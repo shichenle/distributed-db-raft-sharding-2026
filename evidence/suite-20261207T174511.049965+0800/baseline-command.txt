@@ -1,0 +1,1 @@
+C:\Users\马牧原\AppData\Local\Programs\Python\Python313\python.exe -B -X utf8 lab_check.py --candidate-results D:\分布式系统\方向一与方向二联合大作业\工程\evidence\experiments-20261207T174639.739804+0800\candidate.json

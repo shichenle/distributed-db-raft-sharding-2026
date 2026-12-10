@@ -1,0 +1,16 @@
+内存分片数据  路由=range  分片数=4
+  分片 0  customers=1  orders=1
+  分片 1  customers=1  orders=1
+  分片 2  customers=1  orders=1
+  分片 3  customers=0  orders=1
+
+SQLite 基线，订单金额 >= 60
+  JOIN 明细（客户编号, 客户名, 订单编号, 金额）
+  (1, '客户 1', 11, 70)
+  (2, '客户 2', 12, 100)
+  聚合结果（客户编号, 总额, 订单数）
+  (1, 70, 1)
+  (2, 100, 1)
+broadcast broadcast 传输行数 8 SQLite 对拍通过 [(1, 70, 1), (2, 100, 1)]
+repartition repartition 传输行数 5 SQLite 对拍通过 [(1, 70, 1), (2, 100, 1)]
+auto repartition 传输行数 5 SQLite 对拍通过 [(1, 70, 1), (2, 100, 1)]

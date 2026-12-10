@@ -1,0 +1,4 @@
+﻿variant,minimum_amount,customers,orders,sqlite_detail_rows,sqlite_group_rows,projected_duplicate_excess,sqlite_reference_elapsed_ms
+duplicates,0,3,5,4,2,1,0.4054
+predicate,60,3,5,2,2,0,0.125
+empty,101,3,5,0,0,0,0.0961

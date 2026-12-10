@@ -1,0 +1,13 @@
+﻿variant,strategy,minimum_amount,status,estimated_transfer_rows,simulated_transfer_rows,elapsed_ms
+customers_64,broadcast,0,match,192,192,2.1921
+customers_64,repartition,0,match,1600,1600,8.2192
+customers_128,broadcast,0,match,384,384,3.4028
+customers_128,repartition,0,match,1664,1664,8.9151
+customers_256,broadcast,0,match,768,768,2.1127
+customers_256,repartition,0,match,1792,1792,12.9375
+customers_384,broadcast,0,match,1152,1152,3.0961
+customers_384,repartition,0,match,1920,1920,10.9316
+customers_512,broadcast,0,match,1536,1536,7.3012
+customers_512,repartition,0,match,2048,2048,12.3833
+customers_768,broadcast,0,match,2304,2304,4.7497
+customers_768,repartition,0,match,2304,2304,18.4468

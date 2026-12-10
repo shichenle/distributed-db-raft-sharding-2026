@@ -1,0 +1,3 @@
+﻿variant,strategy,minimum_amount,status,estimated_transfer_rows,simulated_transfer_rows,elapsed_ms
+stable_rows,broadcast,0,match,720,720,0.8468
+stable_rows,repartition,0,match,1200,1200,2.1576

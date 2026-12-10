@@ -1,0 +1,529 @@
+{
+  "partition": "3-2",
+  "minority_unconfirmed": true,
+  "minority_read_blocked": true,
+  "write_ms": [
+    251.6117,
+    259.6258,
+    221.935,
+    212.9579,
+    227.9241,
+    226.689,
+    219.8796,
+    224.271,
+    213.2485,
+    242.365,
+    254.3819,
+    222.6441,
+    201.3771,
+    210.5812,
+    193.0808,
+    246.0107,
+    209.5927,
+    191.2095,
+    198.4256,
+    229.1081,
+    178.2126,
+    189.3056,
+    168.8113,
+    212.331,
+    161.6032,
+    189.5806,
+    199.1775,
+    174.877,
+    181.2475,
+    193.0124,
+    162.6408,
+    211.3568,
+    234.4203,
+    191.7852,
+    190.4466,
+    286.5969,
+    181.9463,
+    182.9505,
+    184.599,
+    291.788
+  ],
+  "cold_restart_and_reads_ms": 1336.0281,
+  "initial_commit_index": 44,
+  "majority_election_ms": 1959.9516,
+  "triggered_failover_ms": 2114.3095,
+  "recovered_in_fresh_process": {
+    "keep": 42,
+    "drop": null,
+    "majority": 7,
+    "minority": null
+  },
+  "history": [
+    {
+      "id": 0,
+      "key": "keep",
+      "action": "put",
+      "value": 42,
+      "start": 229328190323800,
+      "end": 229328441731900,
+      "ok": true,
+      "result": true
+    },
+    {
+      "id": 1,
+      "key": "drop",
+      "action": "put",
+      "value": 5,
+      "start": 229328441789100,
+      "end": 229328748404200,
+      "ok": true,
+      "result": true
+    },
+    {
+      "id": 2,
+      "key": "drop",
+      "action": "delete",
+      "value": null,
+      "start": 229328748475100,
+      "end": 229329049281000,
+      "ok": true,
+      "result": true
+    },
+    {
+      "id": 3,
+      "key": "bench",
+      "action": "put",
+      "value": 0,
+      "start": 229329049362800,
+      "end": 229329300886800,
+      "ok": true,
+      "result": true
+    },
+    {
+      "id": 4,
+      "key": "bench",
+      "action": "put",
+      "value": 1,
+      "start": 229329300983700,
+      "end": 229329560535600,
+      "ok": true,
+      "result": true
+    },
+    {
+      "id": 5,
+      "key": "bench",
+      "action": "put",
+      "value": 2,
+      "start": 229329560611200,
+      "end": 229329782473300,
+      "ok": true,
+      "result": true
+    },
+    {
+      "id": 6,
+      "key": "bench",
+      "action": "put",
+      "value": 3,
+      "start": 229329782551800,
+      "end": 229329995435400,
+      "ok": true,
+      "result": true
+    },
+    {
+      "id": 7,
+      "key": "bench",
+      "action": "put",
+      "value": 4,
+      "start": 229329995515700,
+      "end": 229330223362100,
+      "ok": true,
+      "result": true
+    },
+    {
+      "id": 8,
+      "key": "bench",
+      "action": "put",
+      "value": 5,
+      "start": 229330223445800,
+      "end": 229330450073000,
+      "ok": true,
+      "result": true
+    },
+    {
+      "id": 9,
+      "key": "bench",
+      "action": "put",
+      "value": 6,
+      "start": 229330450138600,
+      "end": 229330669901000,
+      "ok": true,
+      "result": true
+    },
+    {
+      "id": 10,
+      "key": "bench",
+      "action": "put",
+      "value": 7,
+      "start": 229330670025000,
+      "end": 229330894231600,
+      "ok": true,
+      "result": true
+    },
+    {
+      "id": 11,
+      "key": "bench",
+      "action": "put",
+      "value": 8,
+      "start": 229330894299800,
+      "end": 229331107472700,
+      "ok": true,
+      "result": true
+    },
+    {
+      "id": 12,
+      "key": "bench",
+      "action": "put",
+      "value": 9,
+      "start": 229331107553300,
+      "end": 229331349783500,
+      "ok": true,
+      "result": true
+    },
+    {
+      "id": 13,
+      "key": "bench",
+      "action": "put",
+      "value": 10,
+      "start": 229331349927500,
+      "end": 229331604217300,
+      "ok": true,
+      "result": true
+    },
+    {
+      "id": 14,
+      "key": "bench",
+      "action": "put",
+      "value": 11,
+      "start": 229331604314100,
+      "end": 229331826868300,
+      "ok": true,
+      "result": true
+    },
+    {
+      "id": 15,
+      "key": "bench",
+      "action": "put",
+      "value": 12,
+      "start": 229331826965000,
+      "end": 229332028245100,
+      "ok": true,
+      "result": true
+    },
+    {
+      "id": 16,
+      "key": "bench",
+      "action": "put",
+      "value": 13,
+      "start": 229332028347800,
+      "end": 229332238839600,
+      "ok": true,
+      "result": true
+    },
+    {
+      "id": 17,
+      "key": "bench",
+      "action": "put",
+      "value": 14,
+      "start": 229332238935700,
+      "end": 229332431930600,
+      "ok": true,
+      "result": true
+    },
+    {
+      "id": 18,
+      "key": "bench",
+      "action": "put",
+      "value": 15,
+      "start": 229332432021900,
+      "end": 229332677943100,
+      "ok": true,
+      "result": true
+    },
+    {
+      "id": 19,
+      "key": "bench",
+      "action": "put",
+      "value": 16,
+      "start": 229332678038500,
+      "end": 229332887504200,
+      "ok": true,
+      "result": true
+    },
+    {
+      "id": 20,
+      "key": "bench",
+      "action": "put",
+      "value": 17,
+      "start": 229332887636200,
+      "end": 229333078741700,
+      "ok": true,
+      "result": true
+    },
+    {
+      "id": 21,
+      "key": "bench",
+      "action": "put",
+      "value": 18,
+      "start": 229333078851500,
+      "end": 229333277179600,
+      "ok": true,
+      "result": true
+    },
+    {
+      "id": 22,
+      "key": "bench",
+      "action": "put",
+      "value": 19,
+      "start": 229333277282700,
+      "end": 229333506289100,
+      "ok": true,
+      "result": true
+    },
+    {
+      "id": 23,
+      "key": "bench",
+      "action": "put",
+      "value": 20,
+      "start": 229333506396200,
+      "end": 229333684525600,
+      "ok": true,
+      "result": true
+    },
+    {
+      "id": 24,
+      "key": "bench",
+      "action": "put",
+      "value": 21,
+      "start": 229333684613400,
+      "end": 229333873799700,
+      "ok": true,
+      "result": true
+    },
+    {
+      "id": 25,
+      "key": "bench",
+      "action": "put",
+      "value": 22,
+      "start": 229333873924800,
+      "end": 229334042635500,
+      "ok": true,
+      "result": true
+    },
+    {
+      "id": 26,
+      "key": "bench",
+      "action": "put",
+      "value": 23,
+      "start": 229334042741700,
+      "end": 229334254975700,
+      "ok": true,
+      "result": true
+    },
+    {
+      "id": 27,
+      "key": "bench",
+      "action": "put",
+      "value": 24,
+      "start": 229334255078300,
+      "end": 229334416578500,
+      "ok": true,
+      "result": true
+    },
+    {
+      "id": 28,
+      "key": "bench",
+      "action": "put",
+      "value": 25,
+      "start": 229334416686900,
+      "end": 229334606166500,
+      "ok": true,
+      "result": true
+    },
+    {
+      "id": 29,
+      "key": "bench",
+      "action": "put",
+      "value": 26,
+      "start": 229334606272300,
+      "end": 229334805367600,
+      "ok": true,
+      "result": true
+    },
+    {
+      "id": 30,
+      "key": "bench",
+      "action": "put",
+      "value": 27,
+      "start": 229334805453900,
+      "end": 229334980225300,
+      "ok": true,
+      "result": true
+    },
+    {
+      "id": 31,
+      "key": "bench",
+      "action": "put",
+      "value": 28,
+      "start": 229334980337900,
+      "end": 229335161473300,
+      "ok": true,
+      "result": true
+    },
+    {
+      "id": 32,
+      "key": "bench",
+      "action": "put",
+      "value": 29,
+      "start": 229335161591400,
+      "end": 229335354497800,
+      "ok": true,
+      "result": true
+    },
+    {
+      "id": 33,
+      "key": "bench",
+      "action": "put",
+      "value": 30,
+      "start": 229335354609400,
+      "end": 229335517136700,
+      "ok": true,
+      "result": true
+    },
+    {
+      "id": 34,
+      "key": "bench",
+      "action": "put",
+      "value": 31,
+      "start": 229335517255800,
+      "end": 229335728482000,
+      "ok": true,
+      "result": true
+    },
+    {
+      "id": 35,
+      "key": "bench",
+      "action": "put",
+      "value": 32,
+      "start": 229335728618700,
+      "end": 229335962925200,
+      "ok": true,
+      "result": true
+    },
+    {
+      "id": 36,
+      "key": "bench",
+      "action": "put",
+      "value": 33,
+      "start": 229335963045000,
+      "end": 229336154734700,
+      "ok": true,
+      "result": true
+    },
+    {
+      "id": 37,
+      "key": "bench",
+      "action": "put",
+      "value": 34,
+      "start": 229336154836000,
+      "end": 229336345167900,
+      "ok": true,
+      "result": true
+    },
+    {
+      "id": 38,
+      "key": "bench",
+      "action": "put",
+      "value": 35,
+      "start": 229336345288200,
+      "end": 229336631776100,
+      "ok": true,
+      "result": true
+    },
+    {
+      "id": 39,
+      "key": "bench",
+      "action": "put",
+      "value": 36,
+      "start": 229336631890300,
+      "end": 229336813714500,
+      "ok": true,
+      "result": true
+    },
+    {
+      "id": 40,
+      "key": "bench",
+      "action": "put",
+      "value": 37,
+      "start": 229336813841000,
+      "end": 229336996677000,
+      "ok": true,
+      "result": true
+    },
+    {
+      "id": 41,
+      "key": "bench",
+      "action": "put",
+      "value": 38,
+      "start": 229336996796500,
+      "end": 229337181276700,
+      "ok": true,
+      "result": true
+    },
+    {
+      "id": 42,
+      "key": "bench",
+      "action": "put",
+      "value": 39,
+      "start": 229337181401300,
+      "end": 229337473064900,
+      "ok": true,
+      "result": true
+    },
+    {
+      "id": 43,
+      "key": "majority",
+      "action": "put",
+      "value": 7,
+      "start": 229339495595400,
+      "end": 229339676964800,
+      "ok": true,
+      "result": true
+    },
+    {
+      "id": 44,
+      "key": "keep",
+      "action": "get",
+      "value": null,
+      "start": 229339677094300,
+      "end": 229339751686800,
+      "ok": true,
+      "result": 42
+    },
+    {
+      "id": 45,
+      "key": "majority",
+      "action": "get",
+      "value": null,
+      "start": 229341967501900,
+      "end": 229342035051000,
+      "ok": true,
+      "result": 7
+    }
+  ],
+  "check": {
+    "status": "PASS",
+    "keys": {
+      "keep": true,
+      "drop": true,
+      "bench": true,
+      "majority": true
+    },
+    "offending_key_history_ids": []
+  }
+}

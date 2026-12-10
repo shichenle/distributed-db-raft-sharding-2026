@@ -1,0 +1,18 @@
+# 文本文件统一以 LF 存入仓库，避免 Windows/Unix 检出差异
+* text=auto eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.json text eol=lf
+*.jsonl text eol=lf
+*.csv text eol=lf
+
+# 二进制文件不做换行转换
+*.docx binary
+*.pdf binary
+*.png binary
+*.zip binary
+
+# 运行证据按原始字节保存：日志/CSV/JSON 均为程序直接输出，不做换行归一化，
+# 以便按 meta.txt 与 output.log 原样复核，避免二次改写
+evidence/** -text

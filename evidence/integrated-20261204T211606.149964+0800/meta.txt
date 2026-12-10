@@ -1,0 +1,4 @@
+20261204T211606.149964+0800
+Windows-11-10.0.22631-SP0
+Python 3.14.0
+seed=20261026 (query fixtures)

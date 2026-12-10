@@ -1,0 +1,1 @@
+D:\python3.14\python.exe -X utf8 -B run.py --demo

@@ -1,0 +1,22 @@
+{
+  "lab2_raft.py": {
+    "source": "四个实验源码与实测结果_24030522.zip / 四个实验_24030522/lab2_raft.py",
+    "sha256": "d966ea07bc367ae4ce4ea01a8d804ed50ac754959221ae52fca927683791da39"
+  },
+  "lab4_verification.py": {
+    "source": "四个实验源码与实测结果_24030522.zip / 四个实验_24030522/lab4_verification.py",
+    "sha256": "1ca997443b9d5f61e97b3c57cc5052ec3a09711c78cedfb494cbb17b7796346e"
+  },
+  "dquery.py": {
+    "source": "E:\\study\\分布式数据库开发\\第6章\\第六章课堂实践\\dquery.py",
+    "sha256": "925503dea9102092948065453a667a12a5fc1f47922bf135f9f55f09f3f3be0e"
+  },
+  "shard_student.py": {
+    "source": "E:\\study\\分布式数据库开发\\第4章\\第四章作业提交版\\1_代码与全绿截图\\shard_student.py",
+    "sha256": "bd70bba1263cee99f14ec0a3f2e6052d74cc838e9f0d1187e3e22e1219269497"
+  },
+  "jepsen.py": {
+    "source": "E:\\study\\分布式数据库开发\\第8章\\第八章课堂实践\\jepsen.py",
+    "sha256": "e8c90a85cc0a007da616651f3deeda16e3e42468a2d926242883df3aebaee0ab"
+  }
+}

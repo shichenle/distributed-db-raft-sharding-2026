@@ -1,0 +1,4 @@
+﻿customers,orders,broadcast,repartition,auto,chosen
+767,1536,2301,2303,2301,broadcast
+768,1536,2304,2304,2304,repartition
+769,1536,2307,2305,2305,repartition

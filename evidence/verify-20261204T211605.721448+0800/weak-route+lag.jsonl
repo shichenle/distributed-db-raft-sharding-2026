@@ -1,0 +1,64 @@
+{"typ": "invoke", "process": 5, "t": 6251626614100, "f": "write", "value": 5001, "op_id": "5:0:write"}
+{"typ": "ok", "process": 5, "t": 6251627114100, "f": "write", "value": [1, 5001], "op_id": "5:0:write"}
+{"typ": "invoke", "process": 1, "t": 6251626656000, "f": "write", "value": 1001, "op_id": "1:0:write"}
+{"typ": "invoke", "process": 6, "t": 6251626666500, "f": "write", "value": 6001, "op_id": "6:0:write"}
+{"typ": "invoke", "process": 2, "t": 6251626678100, "f": "write", "value": 2001, "op_id": "2:0:write"}
+{"typ": "invoke", "process": 4, "t": 6251626688000, "f": "write", "value": 4001, "op_id": "4:0:write"}
+{"typ": "invoke", "process": 7, "t": 6251626698500, "f": "write", "value": 7001, "op_id": "7:0:write"}
+{"typ": "invoke", "process": 0, "t": 6251626709000, "f": "write", "value": 1, "op_id": "0:0:write"}
+{"typ": "invoke", "process": 3, "t": 6251626623800, "f": "write", "value": 3001, "op_id": "3:0:write"}
+{"typ": "ok", "process": 1, "t": 6251628549300, "f": "write", "value": [2, 1001], "op_id": "1:0:write"}
+{"typ": "ok", "process": 6, "t": 6251629128900, "f": "write", "value": [3, 6001], "op_id": "6:0:write"}
+{"typ": "ok", "process": 2, "t": 6251629689900, "f": "write", "value": [4, 2001], "op_id": "2:0:write"}
+{"typ": "invoke", "process": 5, "t": 6251630089700, "f": "read", "value": null, "op_id": "5:0:read"}
+{"typ": "ok", "process": 4, "t": 6251630307800, "f": "write", "value": [5, 4001], "op_id": "4:0:write"}
+{"typ": "ok", "process": 7, "t": 6251630831400, "f": "write", "value": [6, 7001], "op_id": "7:0:write"}
+{"typ": "ok", "process": 0, "t": 6251631570000, "f": "write", "value": [7, 1], "op_id": "0:0:write"}
+{"typ": "ok", "process": 3, "t": 6251632096600, "f": "write", "value": [8, 3001], "op_id": "3:0:write"}
+{"typ": "ok", "process": 5, "t": 6251634091300, "f": "read", "value": [0, 0], "op_id": "5:0:read"}
+{"typ": "invoke", "process": 6, "t": 6251634689600, "f": "read", "value": null, "op_id": "6:0:read"}
+{"typ": "invoke", "process": 1, "t": 6251635652200, "f": "read", "value": null, "op_id": "1:0:read"}
+{"typ": "ok", "process": 1, "t": 6251637875600, "f": "read", "value": [0, 0], "op_id": "1:0:read"}
+{"typ": "invoke", "process": 2, "t": 6251637202400, "f": "read", "value": null, "op_id": "2:0:read"}
+{"typ": "ok", "process": 6, "t": 6251637376500, "f": "read", "value": [0, 0], "op_id": "6:0:read"}
+{"typ": "invoke", "process": 3, "t": 6251637720600, "f": "read", "value": null, "op_id": "3:0:read"}
+{"typ": "invoke", "process": 7, "t": 6251637726600, "f": "read", "value": null, "op_id": "7:0:read"}
+{"typ": "invoke", "process": 4, "t": 6251637195000, "f": "read", "value": null, "op_id": "4:0:read"}
+{"typ": "ok", "process": 2, "t": 6251639180800, "f": "read", "value": [0, 0], "op_id": "2:0:read"}
+{"typ": "invoke", "process": 5, "t": 6251639250700, "f": "write", "value": 5002, "op_id": "5:1:write"}
+{"typ": "invoke", "process": 0, "t": 6251639735600, "f": "read", "value": null, "op_id": "0:0:read"}
+{"typ": "ok", "process": 3, "t": 6251640261000, "f": "read", "value": [0, 0], "op_id": "3:0:read"}
+{"typ": "ok", "process": 7, "t": 6251640702500, "f": "read", "value": [0, 0], "op_id": "7:0:read"}
+{"typ": "ok", "process": 4, "t": 6251641185800, "f": "read", "value": [0, 0], "op_id": "4:0:read"}
+{"typ": "invoke", "process": 1, "t": 6251641240200, "f": "write", "value": 1002, "op_id": "1:1:write"}
+{"typ": "ok", "process": 5, "t": 6251642391100, "f": "write", "value": [9, 5002], "op_id": "5:1:write"}
+{"typ": "ok", "process": 0, "t": 6251642886600, "f": "read", "value": [0, 0], "op_id": "0:0:read"}
+{"typ": "invoke", "process": 6, "t": 6251643331200, "f": "write", "value": 6002, "op_id": "6:1:write"}
+{"typ": "invoke", "process": 2, "t": 6251644993600, "f": "write", "value": 2002, "op_id": "2:1:write"}
+{"typ": "ok", "process": 1, "t": 6251645063000, "f": "write", "value": [10, 1002], "op_id": "1:1:write"}
+{"typ": "invoke", "process": 7, "t": 6251646003200, "f": "write", "value": 7002, "op_id": "7:1:write"}
+{"typ": "invoke", "process": 3, "t": 6251646497200, "f": "write", "value": 3002, "op_id": "3:1:write"}
+{"typ": "ok", "process": 6, "t": 6251646845800, "f": "write", "value": [11, 6002], "op_id": "6:1:write"}
+{"typ": "ok", "process": 2, "t": 6251647344400, "f": "write", "value": [12, 2002], "op_id": "2:1:write"}
+{"typ": "invoke", "process": 5, "t": 6251648005800, "f": "read", "value": null, "op_id": "5:1:read"}
+{"typ": "invoke", "process": 4, "t": 6251648016600, "f": "write", "value": 4002, "op_id": "4:1:write"}
+{"typ": "ok", "process": 7, "t": 6251648355100, "f": "write", "value": [13, 7002], "op_id": "7:1:write"}
+{"typ": "ok", "process": 3, "t": 6251648844700, "f": "write", "value": [14, 3002], "op_id": "3:1:write"}
+{"typ": "invoke", "process": 1, "t": 6251650008700, "f": "read", "value": null, "op_id": "1:1:read"}
+{"typ": "invoke", "process": 0, "t": 6251650016600, "f": "write", "value": 2, "op_id": "0:1:write"}
+{"typ": "ok", "process": 5, "t": 6251650601000, "f": "read", "value": [0, 0], "op_id": "5:1:read"}
+{"typ": "ok", "process": 4, "t": 6251651116600, "f": "write", "value": [15, 4002], "op_id": "4:1:write"}
+{"typ": "ok", "process": 1, "t": 6251652556500, "f": "read", "value": [0, 0], "op_id": "1:1:read"}
+{"typ": "invoke", "process": 6, "t": 6251652580900, "f": "read", "value": null, "op_id": "6:1:read"}
+{"typ": "ok", "process": 0, "t": 6251653045300, "f": "write", "value": [16, 2], "op_id": "0:1:write"}
+{"typ": "invoke", "process": 2, "t": 6251653306600, "f": "read", "value": null, "op_id": "2:1:read"}
+{"typ": "invoke", "process": 3, "t": 6251654116200, "f": "read", "value": null, "op_id": "3:1:read"}
+{"typ": "invoke", "process": 7, "t": 6251655107000, "f": "read", "value": null, "op_id": "7:1:read"}
+{"typ": "ok", "process": 6, "t": 6251655353500, "f": "read", "value": [0, 0], "op_id": "6:1:read"}
+{"typ": "ok", "process": 2, "t": 6251656383900, "f": "read", "value": [0, 0], "op_id": "2:1:read"}
+{"typ": "ok", "process": 3, "t": 6251656919100, "f": "read", "value": [0, 0], "op_id": "3:1:read"}
+{"typ": "ok", "process": 7, "t": 6251657619400, "f": "read", "value": [0, 0], "op_id": "7:1:read"}
+{"typ": "invoke", "process": 0, "t": 6251658196600, "f": "read", "value": null, "op_id": "0:1:read"}
+{"typ": "invoke", "process": 4, "t": 6251658802000, "f": "read", "value": null, "op_id": "4:1:read"}
+{"typ": "ok", "process": 4, "t": 6251661024000, "f": "read", "value": [0, 0], "op_id": "4:1:read"}
+{"typ": "ok", "process": 0, "t": 6251660280600, "f": "read", "value": [0, 0], "op_id": "0:1:read"}

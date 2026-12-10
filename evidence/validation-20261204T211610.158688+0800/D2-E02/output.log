@@ -1,0 +1,6 @@
+D2-E02 三至四分片迁移输入
+SQLite 基线 1 组，候选实现结果 2 组
+候选差异 0 组
+{"variant": "stable_rows", "minimum_amount": 0, "customers": 240, "orders": 960, "sqlite_detail_rows": 960, "sqlite_group_rows": 239, "projected_duplicate_excess": 1, "sqlite_reference_elapsed_ms": 1.9994}
+{"variant": "stable_rows", "strategy": "broadcast", "minimum_amount": 0, "status": "match", "estimated_transfer_rows": 720, "simulated_transfer_rows": 720, "elapsed_ms": 0.8468}
+{"variant": "stable_rows", "strategy": "repartition", "minimum_amount": 0, "status": "match", "estimated_transfer_rows": 1200, "simulated_transfer_rows": 1200, "elapsed_ms": 2.1576}

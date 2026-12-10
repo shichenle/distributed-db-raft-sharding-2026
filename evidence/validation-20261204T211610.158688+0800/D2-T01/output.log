@@ -1,0 +1,12 @@
+D2-T01 SQLite 对拍输入
+SQLite 基线 3 组，候选实现结果 6 组
+候选差异 0 组
+{"variant": "duplicates", "minimum_amount": 0, "customers": 3, "orders": 5, "sqlite_detail_rows": 4, "sqlite_group_rows": 2, "projected_duplicate_excess": 1, "sqlite_reference_elapsed_ms": 0.4054}
+{"variant": "predicate", "minimum_amount": 60, "customers": 3, "orders": 5, "sqlite_detail_rows": 2, "sqlite_group_rows": 2, "projected_duplicate_excess": 0, "sqlite_reference_elapsed_ms": 0.125}
+{"variant": "empty", "minimum_amount": 101, "customers": 3, "orders": 5, "sqlite_detail_rows": 0, "sqlite_group_rows": 0, "projected_duplicate_excess": 0, "sqlite_reference_elapsed_ms": 0.0961}
+{"variant": "duplicates", "strategy": "broadcast", "minimum_amount": 0, "status": "match", "estimated_transfer_rows": 9, "simulated_transfer_rows": 9, "elapsed_ms": 0.0702}
+{"variant": "duplicates", "strategy": "repartition", "minimum_amount": 0, "status": "match", "estimated_transfer_rows": 8, "simulated_transfer_rows": 8, "elapsed_ms": 0.0516}
+{"variant": "predicate", "strategy": "broadcast", "minimum_amount": 60, "status": "match", "estimated_transfer_rows": 6, "simulated_transfer_rows": 6, "elapsed_ms": 0.0345}
+{"variant": "predicate", "strategy": "repartition", "minimum_amount": 60, "status": "match", "estimated_transfer_rows": 5, "simulated_transfer_rows": 5, "elapsed_ms": 0.0329}
+{"variant": "empty", "strategy": "broadcast", "minimum_amount": 101, "status": "match", "estimated_transfer_rows": 0, "simulated_transfer_rows": 0, "elapsed_ms": 0.0256}
+{"variant": "empty", "strategy": "repartition", "minimum_amount": 101, "status": "match", "estimated_transfer_rows": 3, "simulated_transfer_rows": 3, "elapsed_ms": 0.0233}

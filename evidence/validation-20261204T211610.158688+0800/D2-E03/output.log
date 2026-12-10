@@ -1,0 +1,6 @@
+D2-E03 热点复测共用写入输入
+SQLite 基线 1 组，候选实现结果 2 组
+候选差异 0 组
+{"variant": "shared_trace", "minimum_amount": 0, "customers": 64, "orders": 480, "sqlite_detail_rows": 480, "sqlite_group_rows": 51, "projected_duplicate_excess": 70, "sqlite_reference_elapsed_ms": 0.9902}
+{"variant": "shared_trace", "strategy": "broadcast", "minimum_amount": 0, "status": "match", "estimated_transfer_rows": 192, "simulated_transfer_rows": 192, "elapsed_ms": 0.3027}
+{"variant": "shared_trace", "strategy": "repartition", "minimum_amount": 0, "status": "match", "estimated_transfer_rows": 544, "simulated_transfer_rows": 544, "elapsed_ms": 1.0123}

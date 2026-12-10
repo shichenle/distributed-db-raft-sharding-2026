@@ -1,0 +1,21 @@
+D2-E01 小表规模变化输入
+SQLite 基线 6 组，候选实现结果 12 组
+候选差异 0 组
+{"variant": "customers_64", "minimum_amount": 0, "customers": 64, "orders": 1536, "sqlite_detail_rows": 101, "sqlite_group_rows": 49, "projected_duplicate_excess": 1, "sqlite_reference_elapsed_ms": 1.1748}
+{"variant": "customers_128", "minimum_amount": 0, "customers": 128, "orders": 1536, "sqlite_detail_rows": 236, "sqlite_group_rows": 103, "projected_duplicate_excess": 1, "sqlite_reference_elapsed_ms": 1.2822}
+{"variant": "customers_256", "minimum_amount": 0, "customers": 256, "orders": 1536, "sqlite_detail_rows": 500, "sqlite_group_rows": 212, "projected_duplicate_excess": 1, "sqlite_reference_elapsed_ms": 1.5925}
+{"variant": "customers_384", "minimum_amount": 0, "customers": 384, "orders": 1536, "sqlite_detail_rows": 757, "sqlite_group_rows": 327, "projected_duplicate_excess": 1, "sqlite_reference_elapsed_ms": 2.0358}
+{"variant": "customers_512", "minimum_amount": 0, "customers": 512, "orders": 1536, "sqlite_detail_rows": 1019, "sqlite_group_rows": 442, "projected_duplicate_excess": 1, "sqlite_reference_elapsed_ms": 2.3627}
+{"variant": "customers_768", "minimum_amount": 0, "customers": 768, "orders": 1536, "sqlite_detail_rows": 1536, "sqlite_group_rows": 659, "projected_duplicate_excess": 1, "sqlite_reference_elapsed_ms": 3.1259}
+{"variant": "customers_64", "strategy": "broadcast", "minimum_amount": 0, "status": "match", "estimated_transfer_rows": 192, "simulated_transfer_rows": 192, "elapsed_ms": 0.4682}
+{"variant": "customers_64", "strategy": "repartition", "minimum_amount": 0, "status": "match", "estimated_transfer_rows": 1600, "simulated_transfer_rows": 1600, "elapsed_ms": 1.6623}
+{"variant": "customers_128", "strategy": "broadcast", "minimum_amount": 0, "status": "match", "estimated_transfer_rows": 384, "simulated_transfer_rows": 384, "elapsed_ms": 0.6129}
+{"variant": "customers_128", "strategy": "repartition", "minimum_amount": 0, "status": "match", "estimated_transfer_rows": 1664, "simulated_transfer_rows": 1664, "elapsed_ms": 2.0051}
+{"variant": "customers_256", "strategy": "broadcast", "minimum_amount": 0, "status": "match", "estimated_transfer_rows": 768, "simulated_transfer_rows": 768, "elapsed_ms": 0.6064}
+{"variant": "customers_256", "strategy": "repartition", "minimum_amount": 0, "status": "match", "estimated_transfer_rows": 1792, "simulated_transfer_rows": 1792, "elapsed_ms": 2.2596}
+{"variant": "customers_384", "strategy": "broadcast", "minimum_amount": 0, "status": "match", "estimated_transfer_rows": 1152, "simulated_transfer_rows": 1152, "elapsed_ms": 0.7881}
+{"variant": "customers_384", "strategy": "repartition", "minimum_amount": 0, "status": "match", "estimated_transfer_rows": 1920, "simulated_transfer_rows": 1920, "elapsed_ms": 2.8074}
+{"variant": "customers_512", "strategy": "broadcast", "minimum_amount": 0, "status": "match", "estimated_transfer_rows": 1536, "simulated_transfer_rows": 1536, "elapsed_ms": 1.0865}
+{"variant": "customers_512", "strategy": "repartition", "minimum_amount": 0, "status": "match", "estimated_transfer_rows": 2048, "simulated_transfer_rows": 2048, "elapsed_ms": 3.1625}
+{"variant": "customers_768", "strategy": "broadcast", "minimum_amount": 0, "status": "match", "estimated_transfer_rows": 2304, "simulated_transfer_rows": 2304, "elapsed_ms": 1.4479}
+{"variant": "customers_768", "strategy": "repartition", "minimum_amount": 0, "status": "match", "estimated_transfer_rows": 2304, "simulated_transfer_rows": 2304, "elapsed_ms": 3.9606}

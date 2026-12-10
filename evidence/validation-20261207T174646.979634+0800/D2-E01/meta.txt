@@ -1,0 +1,13 @@
+{
+  "timestamp": "2026-12-07T17:46:48+08:00",
+  "seed": 20261026,
+  "environment": "Windows-11-10.0.26300-SP0",
+  "architecture": "AMD64",
+  "logical_cpu_count": 16,
+  "python": "3.13.7",
+  "sqlite": "3.50.4",
+  "backend": "sqlite3 :memory:，另可核对外部候选输出",
+  "elapsed_seconds_for_fixture_validation": 0.136171,
+  "timing_scope": "SQLite 参考查询与本地对拍工具耗时。候选 elapsed_ms 由候选文件提供。",
+  "traffic_scope": "候选传输量只保留申报的估算行数和模拟传输行数。实网流量须另采集。"
+}

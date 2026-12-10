@@ -1,0 +1,7 @@
+﻿variant,strategy,minimum_amount,status,estimated_transfer_rows,simulated_transfer_rows,elapsed_ms
+duplicates,broadcast,0,match,9,9,0.1888
+duplicates,repartition,0,match,8,8,0.1719
+predicate,broadcast,60,match,6,6,0.1105
+predicate,repartition,60,match,5,5,0.0904
+empty,broadcast,101,match,0,0,0.0828
+empty,repartition,101,match,3,3,0.067
